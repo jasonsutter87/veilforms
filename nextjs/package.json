@@ -22,7 +22,7 @@
     "@netlify/blobs": "^10.4.4",
     "@netlify/plugin-nextjs": "^5.15.2",
     "bcryptjs": "^3.0.3",
-    "dompurify": "^3.4.17",
+    "dompurify": "^3.5.0",
     "isomorphic-dompurify": "^2.34.0",
     "jsonwebtoken": "^9.0.3",
     "next": "^16.4.1",
